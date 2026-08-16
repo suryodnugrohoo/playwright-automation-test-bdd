@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Playwright output
+/test-results/
+/playwright-report/
+/playwright/.cache/
+
+# Allure output (generated from test runs)
+/allure-results/
+/allure-report/
+/.allure/
+
+# Documented test cases: keep the PDFs, exclude the Markdown sources
+docs/test-cases/md/
+
+# Environment / secrets
+.env
+.env.*
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor / IDE
+.idea/
+*.swp
